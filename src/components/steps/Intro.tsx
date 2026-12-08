@@ -19,7 +19,8 @@ export const Intro: React.FC<IntroProps> = ({ onStart }) => {
         />
 
         <div className="flex flex-col p-4 sm:p-5 md:p-6 lg:p-8 text-white">
-          <div className="mb-1.5 text-xs uppercase tracking-widest font-semibold" style={{ color: '#E8B830' }}>Consulenza immobiliare</div>
+          <div className="mb-1.5 text-xs uppercase tracking-widest font-semibold" style={{ color: '#E8B830' }}>Progetto di ricerca sui depositi cauzionali
+          </div>
           <h1 className="max-w-xl text-xl font-serif font-semibold leading-tight sm:text-2xl md:text-3xl lg:text-4xl">
             Scopri quanto <span className="italic" style={{ color: '#E8B830' }}>remunera</span>
             <br />
