@@ -103,6 +103,13 @@ export const WorkflowShell: React.FC<WorkflowShellProps> = ({
           Informativa sulla Privacy
         </a>
         {' · '}
+        <a
+          href="/note-informative.html"
+          className="underline underline-offset-4 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+        >
+          Note informative
+        </a>
+        {' · '}
         <CookiePreferencesButton className="underline underline-offset-4 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white" />
       </footer>
     </div>
